@@ -1,4 +1,4 @@
 # Training-utpal 
 This is my first Git repo 
 <br> <b>
-Author Utpal
+Author Utpal (git training)
