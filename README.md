@@ -1,3 +1,4 @@
 # Training-utpal 
-<br>
-This is my first Git repo
+This is my first Git repo 
+<br> <b>
+Author Utpal
